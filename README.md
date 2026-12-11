@@ -1,35 +1,43 @@
 # Cisco Networking Academy – CCNA: Introduction to Networks
 
-## About This Repository
+## Course Overview
 
-This repository contains my certificate of course completion from Cisco Networking Academy.
+This repository documents the successful completion of the **CCNA: Introduction to Networks** course offered by Cisco Networking Academy.
 
-## Certification Details
-
-| Details | Information |
-|---|---|
-| Student Name | Persys Freeda J |
-| Course Name | CCNA: Introduction to Networks |
-| Issuing Organization | Cisco Networking Academy |
-| Certificate Type | Certificate of Course Completion |
-| Issue Date | December 10, 2026 |
-
-## Skills Acquired
-
-- Configuring network switches and end devices.
-- Understanding Ethernet protocols.
-- Configuring routers and end-to-end connectivity.
-- IPv4 and IPv6 addressing.
-- Understanding the OSI model.
-- Applying network security best practices.
-- Troubleshooting network connectivity.
+The course provided foundational knowledge and practical understanding of computer networking, network devices, communication protocols, IP addressing and network troubleshooting.
 
 ## Certificate
 
-The original certificate is available in this repository.
+**Certificate of Course Completion**
 
-**Course:** CCNA: Introduction to Networks
+file:///C:/Users/acer/Downloads/cisco%20certificate%20Persys%20freeda%20J%20212224060185.pdf
+## Skills and Topics Covered
+
+Through this course, I successfully developed knowledge and practical skills in the following areas:
+
+- Configuring switches and end devices to provide access to local and remote network resources.
+- Understanding physical and data link layer protocols in switched networks.
+- Configuring routers to establish end-to-end connectivity between remote devices.
+- Creating IPv4 and IPv6 addressing schemes and verifying network connectivity.
+- Understanding the upper layers of the OSI model and their role in supporting network applications.
+- Configuring small networks using security best practices.
+- Troubleshooting network connectivity issues in small networks.
+
+## Certification Details
+
+| Category | Details |
+|---|---|
+| Certification | CCNA: Introduction to Networks |
+| Issuing Organization | Cisco Networking Academy |
+| Credential Holder | Persys Freeda J |
+| Certification Type | Student-Level Credential |
+| Date of Issue | December 10, 2026 |
+
+## Learning Outcome
+
+Successfully completed the course and gained foundational knowledge of networking concepts, network configuration, IP addressing, security practices and troubleshooting techniques.
 
 ---
 
-*This repository documents my technical learning and certification journey in networking.*
+**Issued by:** Cisco Networking Academy
+
