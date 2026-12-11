@@ -10,7 +10,8 @@ The course provided foundational knowledge and practical understanding of comput
 
 **Certificate of Course Completion**
 
-<img width="876" height="678" alt="Screenshot 2026-12-11 093002" src="https://github.com/user-attachments/assets/21cbf50b-b814-43ca-a238-7494f70eb4d1" />
+<img width="877" height="678" alt="Screenshot 2026-12-11 093132" src="https://github.com/user-attachments/assets/9d2965e2-5113-4937-93ea-7918b79bc74a" />
+
 
 ## Skills and Topics Covered
 
