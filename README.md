@@ -10,7 +10,8 @@ The course provided foundational knowledge and practical understanding of comput
 
 **Certificate of Course Completion**
 
-file:///C:/Users/acer/Downloads/cisco%20certificate%20Persys%20freeda%20J%20212224060185.pdf
+<img width="876" height="678" alt="Screenshot 2026-12-11 093002" src="https://github.com/user-attachments/assets/21cbf50b-b814-43ca-a238-7494f70eb4d1" />
+
 ## Skills and Topics Covered
 
 Through this course, I successfully developed knowledge and practical skills in the following areas:
